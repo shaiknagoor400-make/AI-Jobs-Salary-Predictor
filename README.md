@@ -1,3 +1,5 @@
+https://ai-jobs-salary-predictor-mi3y7x8bblthqgre6rukpy.streamlit.app/
+
 # 💼 AI Jobs Salary Predictor
 <img src="images/import.png" width="120" alt="My photo">
 <img src="images/eda.png" width="120" alt="My photo">
