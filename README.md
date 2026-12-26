@@ -1,10 +1,10 @@
 https://ai-jobs-salary-predictor-mi3y7x8bblthqgre6rukpy.streamlit.app/
 
 # 💼 AI Jobs Salary Predictor
-<img src="images/import.png" width="120" alt="My photo">
-<img src="images/eda.png" width="120" alt="My photo">
-<img src="images/plot.png" width="120" alt="My photo">
-<img src="images/result.png" width="120" alt="My photo">
+<img src="import.png" width="120" alt="My photo">
+<img src="eda.png" width="120" alt="My photo">
+<img src="plot.png" width="120" alt="My photo">
+<img src="result.png" width="120" alt="My photo">
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Pipeline-orange)
