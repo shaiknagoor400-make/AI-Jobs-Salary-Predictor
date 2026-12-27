@@ -233,7 +233,7 @@ Choose the job details and click **Predict salary** to see the estimated annual 
 
 ## 👤 Author
 
-**Your Name**
+**Name**
 📧 shaiknagoor400@gmail.com
 🔗 [LinkedIn](www.linkedin.com/in/shaiknagoormeera) | [GitHub](https://github.com/shaiknagoor400)
 
